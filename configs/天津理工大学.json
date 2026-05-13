@@ -1,0 +1,184 @@
+{
+  "_meta": {
+    "school": "天津理工大学",
+    "spec": "附件9：天津理工大学本科毕业设计说明书（毕业论文）撰写规范(2025）",
+    "description": "适用于天津理工大学本科毕业设计/论文格式检查与转换"
+  },
+  "fonts": {
+    "body_cn": "宋体",
+    "body_en": "Times New Roman",
+    "heading_cn": "黑体",
+    "abstract_cn": "楷体",
+    "caption_cn": "楷体",
+    "caption_en": "Times New Roman",
+    "header_cn": "宋体",
+    "header_en": "Times New Roman"
+  },
+  "sizes_pt": {
+    "title": 22,
+    "chapter": 16,
+    "section": 15,
+    "subsection": 14,
+    "body": 12,
+    "abstract_body": 14,
+    "caption": 10.5,
+    "header": 9,
+    "page_num": 9
+  },
+  "spacing": {
+    "body": {
+      "line_spacing": 1.25,
+      "line_spacing_rule": "MULTIPLE"
+    },
+    "abstract": {
+      "line_spacing_pt": 20,
+      "line_spacing_rule": "EXACTLY"
+    },
+    "ref": {
+      "line_spacing": 1.25,
+      "line_spacing_rule": "MULTIPLE"
+    },
+    "acknowledgement": {
+      "line_spacing": 1.25,
+      "line_spacing_rule": "MULTIPLE"
+    }
+  },
+  "indents": {
+    "body_first_line_indent_chars": 2,
+    "abstract_first_line_indent_pt": 24.1,
+    "ref_hanging_indent_chars": 2
+  },
+  "margins_cm": {
+    "top": 2.5,
+    "bottom": 2.5,
+    "left": 2.5,
+    "right": 2.5
+  },
+  "page": {
+    "header_text": "天津理工大学××××届本科毕业设计说明书（毕业论文）",
+    "page_num_start_from": 1,
+    "page_num_position": "bottom_center",
+    "page_num_font": "宋体",
+    "page_num_size_pt": 9,
+    "header_font": "宋体",
+    "header_size_pt": 9
+  },
+  "abstract": {
+    "cn_title": "摘 要",
+    "cn_title_font": "黑体",
+    "cn_title_size_pt": 16,
+    "cn_title_align": "center",
+    "cn_body_font": "楷体",
+    "cn_body_size_pt": 14,
+    "cn_body_line_spacing_pt": 20,
+    "cn_word_count_min": 300,
+    "cn_word_count_max": 800,
+    "en_title": "ABSTRACT",
+    "en_title_font": "Times New Roman",
+    "en_title_size_pt": 16,
+    "en_title_bold": true,
+    "en_title_align": "center",
+    "en_body_font": "Times New Roman",
+    "en_body_size_pt": 14,
+    "en_body_line_spacing_pt": 20,
+    "kw_label": "关键词：",
+    "kw_label_font": "黑体",
+    "kw_label_size_pt": 16,
+    "kw_body_font": "楷体",
+    "kw_body_size_pt": 14,
+    "kw_min_count": 3,
+    "kw_max_count": 8,
+    "kw_separator": "；",
+    "en_kw_label": "Key Words:",
+    "en_kw_label_font": "Times New Roman",
+    "en_kw_label_size_pt": 16,
+    "en_kw_label_bold": true
+  },
+  "headings": {
+    "chapter": {
+      "font": "黑体",
+      "size_pt": 16,
+      "align": "center",
+      "style": "Heading 1"
+    },
+    "section": {
+      "font": "黑体",
+      "size_pt": 15,
+      "align": "center",
+      "style": "Heading 2"
+    },
+    "subsection": {
+      "font": "黑体",
+      "size_pt": 14,
+      "align": "left",
+      "style": "Heading 3"
+    }
+  },
+  "toc": {
+    "title": "目  录",
+    "title_font": "黑体",
+    "title_size_pt": 16,
+    "title_align": "center",
+    "max_level": 3,
+    "level1_font": "黑体",
+    "level1_size_pt": 14,
+    "level2_font": "宋体",
+    "level2_size_pt": 12,
+    "level3_font": "宋体",
+    "level3_size_pt": 12,
+    "tab_leader": "dot",
+    "exclude": ["摘要", "ABSTRACT", "目录", "参考文献", "致谢", "附录"]
+  },
+  "captions": {
+    "figure_prefix": "图",
+    "table_prefix": "表",
+    "number_font": "Times New Roman",
+    "text_font": "楷体",
+    "size_pt": 10.5
+  },
+  "refs": {
+    "title": "参考文献",
+    "title_font": "黑体",
+    "title_size_pt": 16,
+    "title_align": "center",
+    "body_font": "宋体",
+    "body_size_pt": 12,
+    "body_line_spacing": 1.25,
+    "body_line_spacing_rule": "MULTIPLE",
+    "hanging_indent_chars": 2
+  },
+  "acknowledgement": {
+    "title": "致  谢",
+    "title_font": "黑体",
+    "title_size_pt": 16,
+    "title_align": "center",
+    "body_font": "宋体",
+    "body_size_pt": 12,
+    "body_line_spacing": 1.25,
+    "body_line_spacing_rule": "MULTIPLE"
+  },
+  "check_items": [
+    "中文标题",
+    "中文摘要标题",
+    "中文摘要正文",
+    "中文摘要字数",
+    "中文关键词",
+    "英文摘要标题",
+    "英文摘要正文",
+    "英文关键词",
+    "目录标题",
+    "章标题",
+    "节标题",
+    "小节标题",
+    "正文字体字号",
+    "正文行距缩进",
+    "参考文献标题",
+    "参考文献正文",
+    "致谢标题",
+    "致谢正文",
+    "图表题注",
+    "页眉",
+    "页码",
+    "页边距"
+  ]
+}
